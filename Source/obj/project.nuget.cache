@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "BmoP8TaakIA=",
+  "success": true,
+  "projectFilePath": "/home/daniel/Escritorio/CBoutique/KSP/DerelictTechnologies/DerelictTechnologies.csproj",
+  "expectedPackageFiles": [
+    "/home/daniel/.nuget/packages/jsonpoke/1.2.0/jsonpoke.1.2.0.nupkg.sha512",
+    "/home/daniel/.nuget/packages/kspbuildtools/1.1.1/kspbuildtools.1.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}

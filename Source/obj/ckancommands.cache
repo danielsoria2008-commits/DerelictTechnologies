@@ -1,0 +1,6 @@
+update
+compat add --gamedir "" 1.12
+compat add --gamedir "" 1.11
+compat add --gamedir "" 1.10
+compat add --gamedir "" 1.9
+compat add --gamedir "" 1.8
